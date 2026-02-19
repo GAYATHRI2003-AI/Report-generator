@@ -1,0 +1,117 @@
+{
+    "Sarah": {
+        "role": "PM",
+        "tld": "us",
+        "gender": "female"
+    },
+    "Arjun": {
+        "role": "Backend",
+        "tld": "co.in",
+        "gender": "male"
+    },
+    "David": {
+        "role": "UI/UX",
+        "tld": "com.au",
+        "gender": "male"
+    },
+    "Priya": {
+        "role": "Data",
+        "tld": "co.in",
+        "gender": "female"
+    },
+    "Mark": {
+        "role": "Architect",
+        "tld": "co.uk",
+        "gender": "male"
+    },
+    "Kevin": {
+        "role": "DevOps",
+        "tld": "us",
+        "gender": "male"
+    },
+    "James": {
+        "role": "Security",
+        "tld": "co.uk",
+        "gender": "male"
+    },
+    "Elena": {
+        "role": "QA",
+        "tld": "com.au",
+        "gender": "female"
+    },
+    "Steven": {
+        "role": "Finance",
+        "tld": "us",
+        "gender": "male"
+    },
+    "Ryan": {
+        "role": "Legal",
+        "tld": "co.uk",
+        "gender": "male"
+    },
+    "Chloe": {
+        "role": "Marketing",
+        "tld": "com.au",
+        "gender": "female"
+    },
+    "Amara": {
+        "role": "HR",
+        "tld": "us",
+        "gender": "female"
+    },
+    "Victor": {
+        "role": "Director",
+        "tld": "co.uk",
+        "gender": "male"
+    },
+    "Lucas": {
+        "role": "Frontend",
+        "tld": "us",
+        "gender": "male"
+    },
+    "Aiko": {
+        "role": "AI Research",
+        "tld": "us",
+        "gender": "female"
+    },
+    "Matteo": {
+        "role": "Backend",
+        "tld": "co.uk",
+        "gender": "male"
+    },
+    "Sofia": {
+        "role": "Product",
+        "tld": "us",
+        "gender": "female"
+    },
+    "Wei": {
+        "role": "Data Eng",
+        "tld": "com.au",
+        "gender": "male"
+    },
+    "Zara": {
+        "role": "DevOps",
+        "tld": "co.in",
+        "gender": "female"
+    },
+    "Oliver": {
+        "role": "Security",
+        "tld": "co.uk",
+        "gender": "male"
+    },
+    "Nia": {
+        "role": "QA",
+        "tld": "us",
+        "gender": "female"
+    },
+    "Hassan": {
+        "role": "Cloud Architect",
+        "tld": "co.in",
+        "gender": "male"
+    },
+    "Emily": {
+        "role": "Legal",
+        "tld": "com.au",
+        "gender": "female"
+    }
+}

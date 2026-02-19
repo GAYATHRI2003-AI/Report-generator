@@ -1,0 +1,4 @@
+/* Cleaned up App.css to avoid conflicts with our professional design system */
+.app-container {
+  overflow: hidden;
+}

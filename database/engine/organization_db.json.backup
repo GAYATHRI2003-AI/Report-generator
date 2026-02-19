@@ -1,0 +1,17 @@
+{
+    "employees": {
+        "001": {
+            "name": "Gayathri",
+            "emp_id": "001",
+            "team_id": "T02",
+            "projects": [
+                "P05"
+            ],
+            "reports_generated": [],
+            "joined_date": "2026-01-28",
+            "total_reports": 0
+        }
+    },
+    "teams": {},
+    "projects": {}
+}

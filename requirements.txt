@@ -1,0 +1,14 @@
+﻿gTTS>=2.5.1
+pydub>=0.25.1
+fpdf2>=2.7.8
+sentence-transformers
+numpy
+scikit-learn
+tqdm
+datasets
+sentencepiece
+torch>=2.0.0
+plotly
+fastapi
+uvicorn
+python-multipart
